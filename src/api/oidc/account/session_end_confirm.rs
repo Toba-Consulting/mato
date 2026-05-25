@@ -45,14 +45,14 @@ static PAGE_HTML: &str = const_format!(
 			Sign out session <code>{{did}}</code>?
 			This will immediately invalidate its access token.
 		</p>
-		<form method="POST" action="/_tuwunel/oidc/account_callback">
+		<form method="POST" action="/_mato/oidc/account_callback">
 			<input type="hidden" name="action" value="org.matrix.session_end">
 			<input type="hidden" name="device_id" value="{{did}}">
 			<input type="hidden" name="loginToken" value="{{tok}}">
 			<button type="submit" class="danger">Sign out</button>
 			<a
 				class="cancel"
-				href="/_tuwunel/oidc/account_callback?action=org.matrix.session_view&device_id={{did_enc}}&loginToken={{tok_enc}}"
+				href="/_mato/oidc/account_callback?action=org.matrix.session_view&device_id={{did_enc}}&loginToken={{tok_enc}}"
 			>
 				Cancel
 			</a>

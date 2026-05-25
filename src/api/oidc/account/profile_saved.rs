@@ -30,8 +30,8 @@ static PAGE_HTML: &str = const_format!(
 			Display name for <strong>{{uid}}</strong> updated to: <strong>{{dn}}</strong>.
 		</p>
 		<div class="nav">
-			<a href="/_tuwunel/oidc/account?action=org.matrix.profile">Edit profile</a>
-			<a href="/_tuwunel/oidc/account?action=org.matrix.sessions_list">Back to sessions</a>
+			<a href="/_mato/oidc/account?action=org.matrix.profile">Edit profile</a>
+			<a href="/_mato/oidc/account?action=org.matrix.sessions_list">Back to sessions</a>
 		</div>
 	</body>
 </html>

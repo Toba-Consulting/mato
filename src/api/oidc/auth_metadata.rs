@@ -37,19 +37,19 @@ pub(crate) async fn openid_configuration_route(
 	Ok(Json(ProviderMetadata {
 		issuer,
 
-		authorization_endpoint: format!("{base}/_tuwunel/oidc/authorize"),
+		authorization_endpoint: format!("{base}/_mato/oidc/authorize"),
 
-		registration_endpoint: Some(format!("{base}/_tuwunel/oidc/registration")),
+		registration_endpoint: Some(format!("{base}/_mato/oidc/registration")),
 
-		userinfo_endpoint: Some(format!("{base}/_tuwunel/oidc/userinfo")),
+		userinfo_endpoint: Some(format!("{base}/_mato/oidc/userinfo")),
 
-		token_endpoint: format!("{base}/_tuwunel/oidc/token"),
+		token_endpoint: format!("{base}/_mato/oidc/token"),
 
-		jwks_uri: format!("{base}/_tuwunel/oidc/jwks"),
+		jwks_uri: format!("{base}/_mato/oidc/jwks"),
 
-		account_management_uri: Some(format!("{base}/_tuwunel/oidc/account")),
+		account_management_uri: Some(format!("{base}/_mato/oidc/account")),
 
-		revocation_endpoint: Some(format!("{base}/_tuwunel/oidc/revoke")),
+		revocation_endpoint: Some(format!("{base}/_mato/oidc/revoke")),
 
 		response_modes_supported: Some(vec!["query".to_owned(), "fragment".to_owned()]),
 

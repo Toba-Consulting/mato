@@ -50,7 +50,7 @@ static PAGE_HTML: &str = const_format!(
 			Session <code>{{did}}</code> for <strong>{{uid}}</strong> has been signed out.
 		</p>
 		<div class="nav">
-			<a href="/_tuwunel/oidc/account?action=org.matrix.sessions_list">
+			<a href="/_mato/oidc/account?action=org.matrix.sessions_list">
 				Back to sessions
 			</a>
 		</div>
